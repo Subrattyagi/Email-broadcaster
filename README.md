@@ -26,8 +26,7 @@ mailbatch/
 │   ├── migrations/
 │   └── middleware/
 ├── client/               # React frontend
-├── scripts/              # helpers (create-db, smoke)
-└── docs/                 # notes / guide
+└── scripts/              # helpers (create-db, smoke)
 ```
 
 ## Setup
