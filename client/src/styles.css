@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f3f3;
+  color: #222;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.topbar a {
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+}
+
+.box {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #333;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.linkish {
+  background: transparent;
+  color: #333;
+  border: none;
+  text-decoration: underline;
+  margin-left: 10px;
+  padding: 0;
+}
+
+.muted {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.error {
+  color: #a00;
+  margin-bottom: 8px;
+}
+
+.ok {
+  color: #060;
+  margin-bottom: 8px;
+}
+
+.counts {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.batch-list {
+  padding-left: 18px;
+}
