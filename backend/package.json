@@ -1,14 +1,15 @@
 {
-  "name": "mailbatch",
+  "name": "mailbatch-backend",
   "version": "1.0.0",
-  "description": "Simple batch email service with queue",
+  "description": "MailBatch API and worker",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "worker": "node src/worker.js",
     "migrate": "npx sequelize-cli db:migrate",
-    "migrate:undo": "npx sequelize-cli db:migrate:undo"
+    "migrate:undo": "npx sequelize-cli db:migrate:undo",
+    "create-db": "node scripts/create-db.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -23,7 +24,6 @@
     "sequelize": "^6.37.5"
   },
   "devDependencies": {
-    "pdfkit": "^0.21.0",
     "sequelize-cli": "^6.6.2"
   }
 }
